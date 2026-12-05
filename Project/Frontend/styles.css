@@ -1,0 +1,16 @@
+body {
+  display: flex;
+  justify-content: center; /* Centers horizontally */
+  align-items: center;     /* Centers vertically */
+  min-height: 100vh;       /* Makes body full screen height */
+  margin: 0;
+}
+#signup-tab {
+  display: flex;
+  flex-direction: column;  /* Stacks items top-to-bottom */
+  align-items: center;     /* Centers items horizontally inside the form */
+  gap: 12px;               /* Adds clean spacing between each input */
+}
+.hidden {
+  display: none;
+}
