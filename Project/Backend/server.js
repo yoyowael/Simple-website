@@ -8,7 +8,7 @@ const sql = neon(process.env.DATABASE_URL);
 const port = 3000;
 
 app.use(express.json());
-app.use(express.static(path.join(__dirname, '../Frontend')));
+app.use(express.static(path.join(__dirname, 'public')));
 
 app.post("/signup", async (req, res) => {
     const {name, email, password} = req.body;
